@@ -1,0 +1,6 @@
+{
+  "name": "Proterra Engenharia",
+  "description": "Sistema inteligente de orçamentos e propostas técnicas para regularização fundiária, adequação ambiental e crédito rural.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
